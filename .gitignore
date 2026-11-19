@@ -7,3 +7,5 @@ tmp/
 *.log
 .system_generated/
 .gemini/
+.DS_Store
+Thumbs.db
