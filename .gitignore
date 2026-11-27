@@ -9,3 +9,5 @@ tmp/
 .gemini/
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/
